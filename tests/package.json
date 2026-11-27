@@ -1,0 +1,12 @@
+{
+  "name": "contrapeso-checks",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node browser.mjs",
+    "browsers": "playwright install chromium firefox webkit"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}
